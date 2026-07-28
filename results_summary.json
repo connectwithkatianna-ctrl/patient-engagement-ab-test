@@ -1,0 +1,31 @@
+{
+  "n_per_arm_required": 3205,
+  "n_per_arm_simulated": 3365,
+  "baseline_enrollment_rate": 0.08,
+  "mde_absolute": 0.02,
+  "alpha": 0.05,
+  "power": 0.8,
+  "results": {
+    "rate_control": 0.0847,
+    "rate_variant": 0.1088,
+    "ci_control": [
+      0.0758,
+      0.0946
+    ],
+    "ci_variant": [
+      0.0987,
+      0.1197
+    ],
+    "lift_abs": 0.0241,
+    "lift_rel": 0.2842,
+    "z_stat": 3.34,
+    "p_value": 0.00084,
+    "significant": true
+  },
+  "guardrail": {
+    "optout_control": 0.0158,
+    "optout_variant": 0.0166,
+    "p_value": 0.77204,
+    "breached": false
+  }
+}
